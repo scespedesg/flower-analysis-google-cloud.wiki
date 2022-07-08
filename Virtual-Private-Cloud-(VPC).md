@@ -1,5 +1,3 @@
-# Virtual Private Cloud
-
 ## ¿Que es una VPC?
 
 Ambiente de **red virtual**, aislado y privado que se basa en el concepto de red **definida** por **software**.
