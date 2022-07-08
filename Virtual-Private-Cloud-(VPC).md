@@ -75,11 +75,19 @@ La VPC compartida permite que los [administradores de la organización](https://
 
 * Utilizar proyectos de servicio para separar los centros de presupuestos o de costos internos. Consulta [Facturación](https://cloud.google.com/vpc/docs/shared-vpc#billing) para obtener más detalles.
 
+## Reglas de Firewall
+
+Las reglas de firewall de la nube privada virtual (VPC) se aplican a un proyecto y una red determinados. Las reglas de firewall de VPC permiten o rechazan las conexiones hacia o desde las instancias de máquina virtual (VM) según la configuración que especifiques. Las reglas de firewall de VPC habilitadas siempre se aplican, ya que protegen las instancias sin importar la configuración ni el sistema operativo, incluso si no se iniciaron.
+
+Cada red de VPC funciona como un firewall distribuido. Mientras que las reglas de firewall se definen a nivel de red, las conexiones se permiten o deniegan por instancia. Se puede considerar que las reglas de firewall de VPC existen entre las instancias y otras redes y, también, entre instancias individuales dentro de la misma red.
+
 ### Documentación
 [Documentación Oficial Google VPC](https://cloud.google.com/vpc/docs/vpc)
 
 [Documentación Oficial Google VPC Peering](https://cloud.google.com/vpc/docs/vpc-peering)
 
 [Documentación Oficial Google Shared VPC](https://cloud.google.com/vpc/docs/shared-vpc)
+
+[Documentación Oficial Google Reglas de Firewall](https://cloud.google.com/vpc/docs/firewalls?hl=es-419)
 
 
