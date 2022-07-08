@@ -80,4 +80,6 @@ La VPC compartida permite que los [administradores de la organización](https://
 
 [Documentación Oficial Google VPC Peering](https://cloud.google.com/vpc/docs/vpc-peering)
 
+[Documentación Oficial Google Shared VPC](https://cloud.google.com/vpc/docs/shared-vpc)
+
 
