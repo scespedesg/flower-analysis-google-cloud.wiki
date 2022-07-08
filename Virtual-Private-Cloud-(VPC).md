@@ -63,6 +63,18 @@ El intercambio de tráfico entre redes de VPC es útil para estos entornos:
 
 * Organizaciones que tienen varios dominios administradores de redes que deben comunicarse mediante direcciones IP internas.
 
+## Shared VPC
+
+En la VPC compartida, una [organización](https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy) puede conectar recursos de varios proyectos a una [red de nube privada virtual (VPC)](https://cloud.google.com/vpc/docs/vpc) común para que se comuniquen entre sí de manera segura y eficiente mediante las IP internas de esa red. Cuando usas una VPC compartida, debes designar un proyecto como proyecto host y conectarle uno o más proyectos de servicio. Las redes de VPC en el proyecto host se conocen como redes de VPC compartida. Los [recursos aptos](https://cloud.google.com/vpc/docs/shared-vpc#resources_that_can_be_attached_to_shared_vpc_networks_from_a_service_project) de proyectos de servicio pueden usar subredes en la red de VPC compartida.
+
+La VPC compartida permite que los [administradores de la organización](https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy#organizations) deleguen responsabilidades administrativas, como crear y administrar instancias, a los [Administradores de proyectos de servicio](https://cloud.google.com/vpc/docs/shared-vpc#iam_in_shared_vpc), mientras mantienen un control centralizado de los recursos de la red, como las subredes, las rutas y los firewalls. Este modelo permite que las organizaciones hagan lo siguiente:
+
+* Implementar una recomendación de seguridad de menor privilegio para la administración de la red, la auditoría y el control de acceso. Los Administradores de VPC compartida pueden delegar tareas de administración de la red a los Administradores de la red y seguridad en la red de VPC compartida sin permitir que los Administradores de proyectos de servicio realicen cambios en la red. Los Administradores de proyectos de servicio solo tienen la capacidad de crear y administrar instancias a fin de utilizar la red de VPC compartida. Consulta la sección [administradores y la IAM](https://cloud.google.com/vpc/docs/shared-vpc#iam_in_shared_vpc) para obtener más detalles.
+
+* Aplicar y poner en práctica políticas de control de acceso unificadas a nivel de red para múltiples proyectos de servicio en la organización y, al mismo tiempo, delegar responsabilidades administrativas. Por ejemplo, los Administradores de proyectos de servicio pueden ser Administradores de las instancias de procesamiento en su proyecto, y crear y quitar instancias que utilicen subredes aprobadas en su proyecto host de la VPC compartida.
+
+* Utilizar proyectos de servicio para separar los centros de presupuestos o de costos internos. Consulta [Facturación](https://cloud.google.com/vpc/docs/shared-vpc#billing) para obtener más detalles.
+
 ### Documentación
 [Documentación Oficial Google VPC](https://cloud.google.com/vpc/docs/vpc)
 
