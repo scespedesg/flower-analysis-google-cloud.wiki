@@ -51,8 +51,21 @@ Cloud NAT se puede configurar para escalar automáticamente la cantidad de direc
 
 Cloud NAT no reduce el ancho de banda de la red por VM. Cloud NAT es implementado por la red definida por software Andromeda de Google.
 
+## VPC Peering
+
+El intercambio de tráfico entre redes de VPC de Google Cloud permite la conectividad de las [direcciones IP internas](https://cloud.google.com/vpc/docs/ip-addresses) entre dos redes de nube privada virtual (VPC), sin importar si pertenecen al mismo proyecto o a la misma organización.
+
+El intercambio de tráfico entre redes de VPC te permite conectar redes de VPC para que las cargas de trabajo que se encuentran en redes de VPC diferentes puedan comunicarse de forma interna. El tráfico permanece dentro de la red de Google y no se desvía a la Internet pública.
+
+El intercambio de tráfico entre redes de VPC es útil para estos entornos:
+
+* Ecosistemas de SaaS ([software como servicio](https://wikipedia.org/wiki/Software_as_a_service)) en Google Cloud. Puedes hacer que los servicios estén disponibles de forma privada en distintas redes de VPC dentro de las organizaciones y entre ellas.
+
+* Organizaciones que tienen varios dominios administradores de redes que deben comunicarse mediante direcciones IP internas.
 
 ### Documentación
-[Documentación Oficial Google](https://cloud.google.com/vpc/docs/vpc)
+[Documentación Oficial Google VPC](https://cloud.google.com/vpc/docs/vpc)
+
+[Documentación Oficial Google VPC Peering](https://cloud.google.com/vpc/docs/vpc-peering)
 
 
